@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/index.html
+!/proyecto.html
+!/img/
+!/css/
+/css/*
+!/css/estilos.css
+!/js/
+/js/*
+!/js/catalogo.js
+!/datos/
+/datos/*
+!/datos/libros.json

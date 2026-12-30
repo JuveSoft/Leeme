@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Léeme | Libros con historia</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header id="cabecera">
+        <div class="head">
+            <div>
+                <h1>Léeme</h1><small>Libros con historia que buscan nuevas manos</small>
+            </div><a href="#contacto">Contacto</a>
+        </div><input id="buscar" type="search" placeholder="Buscar título, autor o tema"
+            aria-label="Buscar libros"><select id="categoria" aria-label="Filtrar categoría">
+            <option value="">Todas las categorías</option>
+        </select>
+    </header>
+    <main>
+        <p id="contador"></p>
+        <section id="catalogo" class="catalogo"></section>
+        <div id="centinela"></div>
+    </main>
+    <footer id="contacto"><strong>Léeme</strong>
+        <p>Juve · Alberti 4168, Mar del Plata</p>
+        <p>Teléfono: 223 540-5172 · Retiro en persona, coordinando previamente. Sin envíos.</p>
+    </footer><button id="arriba" aria-label="Volver arriba">Arriba</button>
+    <dialog id="detalle"><button id="cerrar" class="cerrar">Cerrar</button>
+        <div id="detalle-contenido"></div>
+    </dialog>
+    <script src="js/catalogo.js" defer></script>
+</body>
+
+</html>
